@@ -1,0 +1,28 @@
+{
+  "jobs": [
+    {
+      "jobTitle": "react developer",
+      "company": "tcs",
+      "location": "ekm",
+      "salary": "250000",
+      "description": "web developer",
+      "id": 3
+    },
+    {
+      "jobTitle": "web developer",
+      "company": "tcs",
+      "location": "ekm",
+      "salary": "200000",
+      "description": "web developer",
+      "id": 5
+    },
+    {
+      "jobTitle": "software tester",
+      "company": "das & CO",
+      "location": "kochi",
+      "salary": "250000",
+      "description": "web developer",
+      "id": 11
+    }
+  ]
+}
